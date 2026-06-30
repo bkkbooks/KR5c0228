@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0228/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0228/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 氣法要妙至訣
+  date: '2015-08-29 00:54:44.147887'
+  source:
+    repository: kanripo
+    path: KR5c0228
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0228_000-ZTDZ.yaml, hash: 'sha256:20326b6ba2bf5c57dc6ad6a862c63f644f1cfe0437fde677c053c0ab7737ff96'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0228_000-ZTDZ.markers.yaml, hash: 'sha256:0858fa0ba9c9adb8dca1b66c2ebfd1426a652df23e3919419a3db8350c180956'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0228_SJB_000-180451b
+    span:
+    - body
+    - 0
+    - 3820
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:2c6387f7d9015753f501527a91cae6bf466520d9133ef1ad9fc182f493fb949b
