@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5c0228/v1
 canonical_location: https://kanripo.org/bkk/KR5c0228/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 氣法要妙至訣
   identifiers:
@@ -31,9 +31,9 @@ editions:
 - short: SJB
 assets:
   parts:
-  - {seq: 0, filename: KR5c0228_000.yaml, hash: 'sha256:736ce8cd98377917b41d9f67872208d75ab453948a437cc9356bdbad42d22014'}
+  - {seq: 0, filename: KR5c0228_000.yaml, hash: 'sha256:b38f7bfb1df7a51b0979007ebd80ebc3eed382dc3c31ade91f7ac1ba15001b36'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5c0228_000.markers.yaml, hash: 'sha256:afa5bf903fcfde72547fc1c9b3a2a34a58cbbce7c66d6acc07e0ff2d1d9c571b'}
+  - {seq: 0, role: markers, filename: assets/KR5c0228_000.markers.yaml, hash: 'sha256:266f21d01651264a80abd6b6f27b65f50b7a8347827491970f8df4affeb8d17d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -45,4 +45,7 @@ table_of_contents:
   label: juan 000
   type: section
   level: 1
-hash: sha256:8c51d8837f2309f67caa8121bc7549ace2c46bb2eab3c9c3cee6c5e86ce8b13f
+hash: sha256:15e24a9b7a11e2bc10759006fba3398553e822f7ae4f4b7ae87f52e37de0e077
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
